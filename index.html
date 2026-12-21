@@ -105,37 +105,106 @@
       </div>
     </section>
 
+    
     <section class="section" id="projects">
       <div class="container">
-        <p class="section-kicker">04 / SELECTED WORK</p><h2>Projects & practical work.</h2>
-        <p class="section-subtitle">A selection of hands-on work. More project details and source links can be added as they are ready to share.</p>
+        <p class="section-kicker">04 / SELECTED WORK</p>
+        <h2>Projects & practical work.</h2>
+        <p class="section-subtitle">A selection of personal projects and professional experience demonstrating practical backend development skills.</p>
+
         <div class="project-grid">
+
+          <!-- Project 1: Job Application Tracker -->
           <article class="project-card featured-project">
-            <div class="project-top"><span class="project-type">PERSONAL PROJECT · IN DEVELOPMENT</span><span class="project-arrow">↗</span></div>
-            <div class="project-art"><div class="mini-window"><div class="mini-window-bar"><i></i><i></i><i></i></div><div class="mini-layout"><div class="mini-sidebar"></div><div class="mini-content"><b></b><b></b><div></div><div></div><div></div></div></div></div><span class="art-label">JOB TRACKER</span></div>
-            <h3>Job Application Tracker</h3><p>A personal Java and Spring Boot project in early development. The current implementation includes the initial backend setup and a health-check API. Authentication, User/Company roles, job posting and application workflows are planned for future development.</p>
-            <div class="tags"><span>Java 17</span><span>Spring Boot</span><span>MySQL</span><span>Maven</span><span>Health API</span></div>
+            <div class="project-top">
+              <span class="project-type">PERSONAL PROJECT · IN DEVELOPMENT</span>
+              <span class="project-arrow">↗</span>
+            </div>
+
+            <div class="project-art">
+              <div class="mini-window">
+                <div class="mini-window-bar"><i></i><i></i><i></i></div>
+                <div class="mini-layout">
+                  <div class="mini-sidebar"></div>
+                  <div class="mini-content">
+                    <b></b><b></b>
+                    <div></div><div></div><div></div>
+                  </div>
+                </div>
+              </div>
+              <span class="art-label">JOB TRACKER</span>
+            </div>
+
+            <h3>Job Application Tracker</h3>
+            <p>A personal Java and Spring Boot project in early development. The current implementation includes the initial backend setup and a health-check API. Authentication, User/Company roles, job posting and application workflows are planned for future development.</p>
+
+            <div class="tags">
+              <span>Java 17</span>
+              <span>Spring Boot</span>
+              <span>MySQL</span>
+              <span>Maven</span>
+              <span>Health API</span>
+            </div>
+
             <a class="text-link" href="https://github.com/Priyanka-Harchandani/job-application-tracker" target="_blank" rel="noreferrer">View on GitHub <span>↗</span></a>
           </article>
-          <article class="project-card secondary-project">
-            <div class="project-top"><span class="project-type">ENTERPRISE · PROFESSIONAL EXPERIENCE</span><span class="project-arrow">↗</span></div>
-            <div class="bank-art"><div class="bank-circle">01</div><div class="bank-lines"><b></b><b></b><b></b><b></b></div><span>BUSINESS WORKFLOWS</span></div>
-            <h3>Enterprise Banking Applications</h3><p>Contributed to banking modules supporting account opening, customer maintenance and fund-transfer workflows in an enterprise environment.</p>
-            <div class="tags"><span>Java 11</span><span>Spring</span><span>JPA</span><span>Oracle SQL</span><span>Security</span></div>
-            <p class="confidential-note">Selected responsibilities described at a high level; proprietary implementation details omitted.</p>
-          </article>
+
+
+
+          <!-- Project 2: Global Superstore -->
           <article class="project-card secondary-project">
             <div class="project-top">
               <span class="project-type">PERSONAL PROJECT · COMPLETED</span>
               <span class="project-arrow">↗</span>
             </div>
-            <div class="bank-art">
-              <div class="bank-circle">03</div>
-              <div class="bank-lines"><b></b><b></b><b></b><b></b></div>
-              <span>GRADE MANAGEMENT API</span>
+
+            <div class="project-art">
+              <div class="bank-art">
+                <div class="bank-circle">02</div>
+                <div class="bank-lines">
+                  <b></b><b></b><b></b><b></b>
+                </div>
+                <span>INVENTORY MANAGEMENT</span>
+              </div>
             </div>
+
+            <h3>Global Superstore</h3>
+            <p>A web-based inventory management application built with Java and Spring Boot. Supports adding, viewing and updating inventory items, with input validation and business rules including a five-day update restriction.</p>
+
+            <div class="tags">
+              <span>Java 17</span>
+              <span>Spring Boot</span>
+              <span>Spring MVC</span>
+              <span>Thymeleaf</span>
+              <span>JUnit 5</span>
+              <span>Mockito</span>
+              <span>Maven</span>
+            </div>
+
+            <a class="text-link" href="https://github.com/Priyanka-Harchandani/global-superstore" target="_blank" rel="noreferrer">View on GitHub <span>↗</span></a>
+          </article>
+
+
+          <!-- Project 3: Grade Submission API -->
+          <article class="project-card secondary-project">
+            <div class="project-top">
+              <span class="project-type">PERSONAL PROJECT · COMPLETED</span>
+              <span class="project-arrow">↗</span>
+            </div>
+
+            <div class="project-art">
+              <div class="bank-art">
+                <div class="bank-circle">03</div>
+                <div class="bank-lines">
+                  <b></b><b></b><b></b><b></b>
+                </div>
+                <span>GRADE MANAGEMENT API</span>
+              </div>
+            </div>
+
             <h3>Grade Submission API</h3>
-            <p>A RESTful API for managing students, courses, enrollments and grade submissions, featuring JWT-based authentication, Spring Security and custom input validation.</p>
+            <p>A RESTful API for managing students, courses, enrollments and grade submissions, featuring JWT-based authentication, Spring Security and input validation.</p>
+
             <div class="tags">
               <span>Java</span>
               <span>Spring Boot</span>
@@ -144,11 +213,44 @@
               <span>JPA</span>
               <span>H2</span>
             </div>
+
             <a class="text-link" href="https://github.com/Priyanka-Harchandani/grade-submission-api" target="_blank" rel="noreferrer">View on GitHub <span>↗</span></a>
           </article>
+
+          <!-- Project 4: Enterprise Banking Applications -->
+          <article class="project-card secondary-project">
+            <div class="project-top">
+              <span class="project-type">ENTERPRISE · PROFESSIONAL EXPERIENCE</span>
+              <span class="project-arrow">↗</span>
+            </div>
+
+            <div class="bank-art">
+              <div class="bank-circle">04</div>
+              <div class="bank-lines">
+                <b></b><b></b><b></b><b></b>
+              </div>
+              <span>BUSINESS WORKFLOWS</span>
+            </div>
+
+            <h3>Enterprise Banking Applications</h3>
+            <p>Contributed to banking modules supporting account opening, customer maintenance and domestic/foreign fund-transfer workflows in an enterprise environment.</p>
+
+            <div class="tags">
+              <span>Java 11</span>
+              <span>Spring Boot</span>
+              <span>Spring MVC</span>
+              <span>JPA</span>
+              <span>Oracle SQL</span>
+              <span>Security</span>
+            </div>
+
+            <p class="confidential-note">Selected responsibilities described at a high level; proprietary implementation details omitted.</p>
+          </article>
+
         </div>
       </div>
     </section>
+
 
     <section class="section education-section" id="education">
       <div class="container two-col">
